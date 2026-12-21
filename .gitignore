@@ -1,0 +1,52 @@
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+env/
+
+# IDE
+.vscode/
+
+# Dataset archives
+*.zip
+
+# Evaluation datasets
+new_dataset_evaluation/images/
+new_dataset_evaluation/labels/
+new_dataset_evaluation/cropped_plates/
+
+# Generated evaluation CSV files
+new_dataset_evaluation/ocr_predictions.csv
+new_dataset_evaluation/ground_truth.csv
+new_dataset_evaluation/evaluation_mismatches.csv
+
+# Generated outputs
+output/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Training datasets
+New_dataset/
+dataset/
+
+# Evaluation data
+new_dataset_evaluation/
+
+# Generated output
+output/
